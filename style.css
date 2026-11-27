@@ -4,3 +4,27 @@ main{display:grid;grid-template-columns:1.13fr 1fr;background:white;border-radiu
 @media(max-width:850px){header,main,footer{width:calc(100% - 40px)}main{grid-template-columns:1fr 1fr}.details{padding:34px 24px}.campaign{margin:35px 24px}.actions{gap:7px}.action{padding:13px 11px}.model{left:6%;right:6%}}
 @media(max-width:680px){header,main,footer{width:min(100% - 28px,490px)}header{height:67px}.brand{width:116px}.country{margin-left:10px;padding-left:10px;font-size:.75rem}.demo{font-size:.75rem;padding:5px 10px}main{display:flex;flex-direction:column;border-radius:14px}.showroom{height:clamp(239px,63vw,307px)}.campaign{margin:19px 22px}.campaign h2{font-size:clamp(2.7rem,10vw,3.45rem);line-height:.89;margin:12px 0}.eyebrow{font-size:.75rem}.showroom>img{width:73%;left:61%;top:59%}.stage{top:65%}.model{bottom:11px;left:22px;right:15px;padding-top:8px}.model .eyebrow{font-size:.75rem;letter-spacing:.07em}.model p{font-size:1.13rem;margin-top:2px}.finishes button{width:32px}.details{padding:26px 22px 24px}.details h1{font-size:clamp(2.15rem,9vw,3rem);margin:13px 0 6px}.subtitle{font-size:1rem}.actions{margin:20px 0 4px}.rows a{padding:14px 0}.drive{margin-top:17px}footer{padding:18px 0;font-size:.75rem}}
 @media(max-width:355px){.country{display:none}.details{padding-inline:16px}footer{flex-wrap:wrap;gap:8px}.model{left:14px}}
+
+.showroom > .paint-layer {
+  opacity: 0;
+  transition: opacity 420ms ease-in-out;
+  pointer-events: none;
+}
+.showroom > .paint-visible { opacity: 1; }
+.finishes button[data-paint="graphite"]::after { background: #2a2d34; }
+.finishes button[data-paint="miami-blue"]::after { background: #41d9d2; }
+.finishes button[data-paint="fuchsia"]::after { background: #fa078b; }
+.model { z-index: 2; }
+.finishes { flex-shrink: 0; }
+@media (min-width: 681px) and (max-width: 850px) {
+  .finishes button { width: 28px; }
+  .model { left: 5%; right: 5%; }
+}
+@media (max-width: 400px) {
+  .model { left: 12px; right: 6px; }
+  .finishes button { width: 26px; }
+  .model .eyebrow { letter-spacing: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .showroom > .paint-layer { transition: none; }
+}
