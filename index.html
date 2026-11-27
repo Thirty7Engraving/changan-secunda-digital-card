@@ -4,6 +4,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#102b34"><meta name="description" content="A demo digital business card for Changan Secunda. Save the showroom's contact details, get directions or book a test drive.">
 <title>Changan Secunda · Digital Business Card</title><link rel="stylesheet" href="style.css"><script defer src="card.js"></script>
+<link rel="stylesheet" href="featured.css"><script defer src="featured-vehicles.js"></script>
 </head>
 <body>
 <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
@@ -15,7 +16,7 @@
 <symbol id="wheel" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2"/><path d="m3.5 9.3 6.8 2.2m3.4 0 6.8-2.2M11 14l-1 6m3-6 1 6"/></symbol>
 <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
 </defs></svg>
-<header><div class="mast"><img class="brand" src="logo.webp" alt="Changan"><span class="country">South Africa</span></div><span class="demo">Demo card</span></header>
+<header><div class="mast"><img class="brand" src="logo.webp" alt="Changan"><span class="country">South Africa</span></div><nav class="card-nav" aria-label="Card navigation"><a href="#featured-vehicles">Featured vehicles</a><span class="demo">Demo card</span></nav></header>
 <main>
 <section class="showroom" aria-label="Featured vehicle">
 <div class="ribs" aria-hidden="true"></div><div class="stage" aria-hidden="true"></div>
@@ -36,6 +37,28 @@
 <a class="drive" href="https://www.changanmotors.co.za/book-your-test-drive/" target="_blank" rel="noopener"><svg><use href="#wheel"/></svg>Book a test drive</a>
 </section>
 </main>
+<section class="featured" id="featured-vehicles" aria-labelledby="featured-heading">
+<h2 id="featured-heading">Featured vehicles</h2>
+<div class="vehicle-grid" id="vehicle-grid"></div>
+<template id="vehicle-listing">
+  <article class="vehicle-card">
+    <div class="vehicle-image"><span class="powertrain" data-field="powertrain"></span><img loading="lazy" alt=""></div>
+    <div class="vehicle-info">
+      <h3 data-field="name"></h3>
+      <p class="vehicle-trim" data-field="trim"></p>
+      <p class="vehicle-price">From <strong></strong></p>
+      <div class="vehicle-specs">
+        <p class="metric-label" data-field="metricLabel"></p><p class="metric" data-field="metric"></p>
+        <p class="extra" data-field="detail"></p>
+      </div>
+      <p class="connectivity" data-field="connectivity"></p>
+      <a target="_blank" rel="noopener">Full specifications</a>
+    </div>
+  </article>
+</template>
+<noscript><p><a href="https://www.changanmotors.co.za/">Explore the Changan range</a></p></noscript>
+<p class="featured-note">Changan South Africa starting prices and manufacturer test figures. Confirm current pricing and availability with the Secunda showroom.</p>
+</section>
 <footer><span>37onza <i>/</i> Digital card concept</span><a href="https://www.changanmotors.co.za/" target="_blank" rel="noopener">changanmotors.co.za</a></footer>
 <dialog aria-labelledby="qrtitle" aria-describedby="qrdesc"><button class="dismiss" type="button" aria-label="Close QR code"><svg><use href="#close"/></svg></button><h2 id="qrtitle">Scan to save</h2><p id="qrdesc">Scan this code with your phone camera to add Changan Secunda to your contacts.</p><img src="contact-qr.svg" alt="QR code for the Changan Secunda contact" width="300" height="300"><a class="action save" href="changan-secunda.vcf" download>Save contact</a></dialog>
 </body></html>
