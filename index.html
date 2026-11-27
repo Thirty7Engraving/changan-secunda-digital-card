@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102b34"><meta name="description" content="A demo digital business card for Changan Secunda. Save the showroom's contact details, get directions or book a test drive.">
+<title>Changan Secunda · Digital Business Card</title><link rel="stylesheet" href="style.css"><script defer src="card.js"></script>
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+<symbol id="contact" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2.5"/><circle cx="8" cy="10.5" r="1.8"/><path d="M4.9 15.4c.7-2.7 5.5-2.7 6.2 0M14 10h5m-5 4h4"/></symbol>
+<symbol id="qr" viewBox="0 0 24 24"><path d="M3 3h7v7H3zm11 0h7v7h-7zM3 14h7v7H3zm11 0h3v3h4m-7 0v4h3m4-2v2"/></symbol>
+<symbol id="phone" viewBox="0 0 24 24"><path d="m7 3 3 5-2.4 2.5c1.4 2.7 3.1 4.4 5.9 5.8l2.5-2.4 5 2.8c-.2 2.9-1.6 5.1-4.5 4.3C9.7 19.2 4.8 14.3 3 7.3 2.4 4.8 4.4 3.1 7 3Z"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="m3 6 9 7 9-7"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.2"/></symbol>
+<symbol id="wheel" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2"/><path d="m3.5 9.3 6.8 2.2m3.4 0 6.8-2.2M11 14l-1 6m3-6 1 6"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+</defs></svg>
+<header><div class="mast"><img class="brand" src="logo.webp" alt="Changan"><span class="country">South Africa</span></div><span class="demo">Demo card</span></header>
+<main>
+<section class="showroom" aria-label="Featured vehicle">
+<div class="ribs" aria-hidden="true"></div><div class="stage" aria-hidden="true"></div>
+<div class="campaign"><span class="eyebrow rule">CHANGAN MOTORS</span><h2>Driven to<br><em>evolve.</em></h2></div>
+<img id="vehicle" src="orange.webp" alt="Deepal S07 in Sunset Orange" width="970" height="378">
+<div class="model"><div><span class="eyebrow">Electric coupé-SUV</span><p>DEEPAL S07</p></div><div class="finishes" role="group" aria-label="Vehicle paint colour">
+<button type="button" data-paint="orange" aria-label="Sunset Orange" aria-pressed="true" title="Sunset Orange"></button><button type="button" data-paint="teal" aria-label="Nebula Green" aria-pressed="false" title="Nebula Green"></button><button type="button" data-paint="white" aria-label="Comet White" aria-pressed="false" title="Comet White"></button></div></div>
+</section>
+<section class="details" aria-label="Dealership business card">
+<div class="eyebrow label"><span></span>Digital business card</div>
+<h1>Changan <strong>Secunda</strong></h1><p class="subtitle">Sales &amp; showroom enquiries</p>
+<div class="actions"><a class="action save" href="changan-secunda.vcf" download><svg><use href="#contact"/></svg>Save contact</a><button class="action secondary" id="openqr" type="button"><svg><use href="#qr"/></svg>Show QR</button></div>
+<div class="rows">
+<a href="tel:+27660971904"><span class="ico"><svg><use href="#phone"/></svg></span><span><small>Call the showroom</small><b>066 097 1904</b></span></a>
+<a href="mailto:salesCS@connextaauto.co.za"><span class="ico"><svg><use href="#mail"/></svg></span><span><small>Email sales</small><b>salesCS@connextaauto.co.za</b></span></a>
+<a href="https://www.google.com/maps/search/?api=1&amp;query=Changan+Secunda+Pearl+Centre+Pearl+Street+Secunda+2302" target="_blank" rel="noopener"><span class="ico"><svg><use href="#pin"/></svg></span><span><small>Get directions</small><b>Pearl Centre, Pearl Street</b><span class="city">Secunda, Mpumalanga, 2302</span></span></a>
+</div>
+<a class="drive" href="https://www.changanmotors.co.za/book-your-test-drive/" target="_blank" rel="noopener"><svg><use href="#wheel"/></svg>Book a test drive</a>
+</section>
+</main>
+<footer><span>37onza <i>/</i> Digital card concept</span><a href="https://www.changanmotors.co.za/" target="_blank" rel="noopener">changanmotors.co.za</a></footer>
+<dialog aria-labelledby="qrtitle" aria-describedby="qrdesc"><button class="dismiss" type="button" aria-label="Close QR code"><svg><use href="#close"/></svg></button><h2 id="qrtitle">Scan to save</h2><p id="qrdesc">Scan this code with your phone camera to add Changan Secunda to your contacts.</p><img src="contact-qr.svg" alt="QR code for the Changan Secunda contact" width="300" height="300"><a class="action save" href="changan-secunda.vcf" download>Save contact</a></dialog>
+</body></html>
